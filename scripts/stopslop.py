@@ -471,6 +471,9 @@ def main() -> int:
             sys.stderr.write(f"ошибка: не смог прочитать {args.file}: {exc}\n")
             return 2
 
+    # BOM в начале файла ставит редактор, это не след чата
+    text = text.removeprefix("\ufeff")
+
     compiled = {m["id"]: rx for m in markers if (rx := compile_marker(m))}
 
     # (severity, category, id, title, строка, фрагмент или сводка, fix, сводка?)

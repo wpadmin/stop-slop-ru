@@ -37,7 +37,7 @@ python3 scripts/stopslop.py --list                         # список все
 ## Что внутри
 
 - `SKILL.md` — правила, быстрые проверки, шкала оценки.
-- `markers.yaml` — все маркеры в одном файле (сейчас 49). Отсюда их берёт и человек, и линтер.
+- `markers.yaml` — все маркеры в одном файле (сейчас 59). Отсюда их берёт и человек, и линтер.
 - `scripts/stopslop.py` — линтер.
 - `scripts/selftest.py` — самопроверка корпуса: каждый regex ловит свои примеры и молчит на чистом тексте.
 - `references/` — словарь фраз, разбор структур, примеры «было / стало».
@@ -46,7 +46,7 @@ python3 scripts/stopslop.py --list                         # список все
 
 ## Откуда взялось
 
-Идею, структуру и шкалу оценки я взял из [stop-slop](https://github.com/hardikpandya/stop-slop) — спасибо автору. Русские маркеры собрал из разборов ИИ-текста 2025–2026: статьи на Habr и vc.ru, материалы «Грамоты», разбор [«Мела»](https://mel.fm/gramotnost/gramotny-otvet/7352084-eto-ne-prosto-oborot-eto-izdevatelstvo-5-otvratitelnykh-oshibok-kotoryye-vydayut-ii-v-tekste) о синтаксических кальках.
+Идею, структуру и шкалу оценки я взял из [stop-slop](https://github.com/hardikpandya/stop-slop) — спасибо автору. Русские маркеры собрал из разборов ИИ-текста 2025–2026: статьи на Habr и vc.ru, материалы «Грамоты», списки признаков в английской ([Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)) и русской ([Признаки сгенерированности текста](https://ru.wikipedia.org/wiki/Википедия:Признаки_сгенерированности_текста)) Википедии, замер [Graphite](https://graphite.io/research/ai-tells), разбор [«Мела»](https://mel.fm/gramotnost/gramotny-otvet/7352084-eto-ne-prosto-oborot-eto-izdevatelstvo-5-otvratitelnykh-oshibok-kotoryye-vydayut-ii-v-tekste) о синтаксических кальках.
 
 ## Лицензия
 
